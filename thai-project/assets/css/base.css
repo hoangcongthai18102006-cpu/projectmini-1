@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=DMDisplay+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --color-one: #efefef;
+  --color-two: #31363b;
+  --color-three: #dce8eb;
+
+  --font: "DM Sans", sans-serif;
+}
+* {
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+a {
+  text-decoration: none;
+}
+/* button */
+.button {
+  background: #f7d9c4;
+  padding: 17px 30px;
+  font-size: 20px;
+  border: 1 px solid #f7d9c4;
+  border-radius: 5px;
+  display: inline-block;
+}
+.button:hover {
+  background: #ffffff;
+}
+/* end button */
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  /* margin: auto; */
+}
+@media screen and (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .container {
+    max-width: 540px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .container {
+    max-width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
